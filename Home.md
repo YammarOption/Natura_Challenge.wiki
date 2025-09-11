@@ -14,7 +14,7 @@ Una sola creatura contro una regione intera di allenatori, riuscirà a riportare
 
 ### Link Utili
 * [Regole](Regole)
-* [Pokémon](Pokèmon)
+* [Pokémon](Pokémon)
 * [Personaggi](Personaggi)
 
 ### Riassunto delle run
