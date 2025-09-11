@@ -21,7 +21,7 @@
 ---
 ## Dati di gioco
 
-Tipo: 
+### Tipo: ![img](https://media.pokemoncentral.it/wiki/d/d6/Icona_Erba_St_completa.png)![img](https://media.pokemoncentral.it/wiki/2/22/Icona_Veleno_St_completa.png)
 
 ### Statistiche Base
 
