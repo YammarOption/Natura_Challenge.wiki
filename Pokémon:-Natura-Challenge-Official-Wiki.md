@@ -21,6 +21,6 @@ Una sola creatura contro una regione intera di allenatori, riuscirà a riportare
 
 |   | Pokémon      |   Punteggio | Commento             |
 |----|------------|-------:|---------------------|
-| ![img](https://archives.bulbagarden.net/media/upload/e/e7/Spr_1g_001.png) | [Bulbohsauro]()     |   95    | Abuso di sonno e crescita per sweeppare       |
+| ![img](https://archives.bulbagarden.net/media/upload/e/e7/Spr_1g_001.png) | [Bulbohsauro](Bulbohsauro)     |   95    | Abuso di sonno e crescita per sweeppare       |
 
 
