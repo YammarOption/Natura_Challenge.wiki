@@ -1,4 +1,5 @@
-
+# Regole della Natura Challenge: 
+ 
 1. Solo un Pokémon per run, ottenuto al laboratorio
 2. Il Pokémon non può evolvere.
 2. Il Pokémon non può imparare nessuna mossa che non sia per livello; le MT e MN sono bandite
