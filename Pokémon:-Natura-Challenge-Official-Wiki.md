@@ -12,9 +12,9 @@ Quando l'ego umano sorpassa i suoi limiti, e gli equilibri tra natura e tecnolog
 Una sola creatura contro una regione intera di allenatori, riuscirà a riportare l'equilibrio a Kanto e a porre fine alle aberrazioni che l'ego umano ha creato?
 
 ### Link Utili
-* [Regole](Regole della Natura Challenge)
-* [Pokémon]()
-* [Personaggi]()
+* [Regole](Regole)
+* [Pokémon](Pokèmon)
+* [Personaggi](Personaggi)
 
 ### Riassunto delle run
 
