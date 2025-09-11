@@ -37,12 +37,26 @@ Tipo:
 
 ### Mosse
 
-| Ability/Move | Description |
-|--------------|-------------|
-| Example Move | Short note  |
+| Livello | Mossa         |
+|--------|--------------|
+| 0      | AZIONE       |
+| 1      | RUGGITO      |
+| 7      | PARASSISEME  |
+| 13     | FRUSTATA     |
+| 20     | VELENPOLVERE |
+| 27     | FOGLIELAMA   |
+| 34     | CRESCITA     |
+| 41     | SONNIFERO    |
+| 48     | SOLARRAGGIO  |
 
 ---
 
 ## Commento Generale
 
-A short description about this character, personality, background, or role.  
+Bulbohsauro è un figo, la combo sonnifero->crescita insieme al badge boost glitch e sonnifero->solarraggio rendono molte delle lotte late game relativamente facili.
+
+---
+
+## Momenti Salienti
+[![Watch the video](https://i.sstatic.net/Vp2cE.png)](https://www.twitch.tv/letalstreams/clip/ViscousTiredEmuBIRB-DAwZ81msJs6inmqO?filter=clips&range=24hr&sort=time)
+
