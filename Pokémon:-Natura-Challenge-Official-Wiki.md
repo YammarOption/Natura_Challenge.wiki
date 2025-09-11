@@ -1,4 +1,3 @@
-# Pokémon: Natura Challenge Official Wiki
 
 Wiki ufficiale per la Natura Challenge di Pokémon by [LetalStreams](https://www.twitch.tv/letalstreams)
 
