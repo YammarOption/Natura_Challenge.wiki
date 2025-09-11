@@ -38,7 +38,7 @@
 
 | Livello | Mossa         |
 |--------|--------------|
-| 0      | AZIONE       |
+| 1      | AZIONE       |
 | 1      | RUGGITO      |
 | 7      | PARASSISEME  |
 | 13     | FRUSTATA     |
