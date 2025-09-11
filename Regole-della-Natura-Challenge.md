@@ -1,4 +1,3 @@
-# Regole della Natura Challenge
 
 1. Solo un Pokémon per run, ottenuto al laboratorio
 2. Il Pokémon non può evolvere.
