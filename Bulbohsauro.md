@@ -58,5 +58,5 @@ Bulbohsauro è un figo, la combo sonnifero->crescita insieme al badge boost glit
 ---
 
 ## Momenti Salienti
-[![Watch the video](https://i.sstatic.net/Vp2cE.png)](https://www.twitch.tv/letalstreams/clip/ViscousTiredEmuBIRB-DAwZ81msJs6inmqO?filter=clips&range=24hr&sort=time)
+* [Bulbohsauro va a caccia](https://www.twitch.tv/letalstreams/clip/ViscousTiredEmuBIRB-DAwZ81msJs6inmqO?filter=clips&range=24hr&sort=time)
 
