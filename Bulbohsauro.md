@@ -33,7 +33,6 @@
 | Speciali    | 69     |
 | Velocità    | 45     |
 | Crit%       | 8.79 - 70.3      |
----
 
 ### Mosse
 
