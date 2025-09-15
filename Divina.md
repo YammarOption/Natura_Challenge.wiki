@@ -3,12 +3,17 @@
   <tr>
     <td style="width:70%; vertical-align:top;">
       <blockquote>
-        <em>"Padre Tempo dice che il mio potere amplifica di 15 volte la forza, ma io non mi accontento. Vedrai, un giorno potrò fare diventare i mortali 30, no... 31 volte più forte"</em><br>
-        <div align="right">— Divina</div>
-      </blockquote>
+  <em>
+    "Padre Tempo dice che il mio potere amplifica di 15 volte la forza,<br>
+    ma io non mi accontento. Vedrai,
+    un giorno potrò fare diventare i mortali 30, no...<br>
+    31 volte più forti"
+  </em><br>
+  <div align="right">— Divina</div>
+</blockquote>
     </td>
     <td style="width:30%; text-align:center;">
-      <img src="https://archives.bulbagarden.net/media/upload/0/06/Jr_Trainer_F_OD.png" alt="Character Image",width="200" height="100">
+      <img src="https://archives.bulbagarden.net/media/upload/0/06/Jr_Trainer_F_OD.png" alt="Character Image",width="100" height="100">
     </td>
   </tr>
 </table>
