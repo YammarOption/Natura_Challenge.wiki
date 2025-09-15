@@ -13,7 +13,7 @@
 </blockquote>
     </td>
     <td style="width:30%; text-align:center;">
-      <img src="https://archives.bulbagarden.net/media/upload/0/06/Jr_Trainer_F_OD.png" alt="Character Image",width="100" height="100">
+      <img src="https://archives.bulbagarden.net/media/upload/0/01/Copycat_RB.png" alt="Character Image",width="100" height="100">
     </td>
   </tr>
 </table>
